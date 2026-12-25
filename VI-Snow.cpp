@@ -1,6 +1,5 @@
 // VI-Snow: F11 turns the game's own unused snow on and off (GTA VI 1.0.2.1 only).
 // Snow on the ground, roofs, trees and parked cars, and rain/weather falling as snow.
-// Snow addresses from kGierek/dynamic-weather-seasons; this code is separate.
 #include <windows.h>
 #include <cstdio>
 #include <cstring>

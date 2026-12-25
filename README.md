@@ -1,36 +1,119 @@
+<div align="center">
+
 # VI-Snow
 
-Turns on GTA VI's own snow. The game has a snow system but never uses it. Press **F11** in game to switch it on or off.
+**Let it snow in *Grand Theft Auto VI* (game build `1.0.2.1`)**<br>
+*The game has its own snow but never turns it on. Press F11 and Leonida turns white. One DLL, nothing else to install.*
 
-With it on:
+<a href="https://github.com/IkBrian/VI-Snow/releases/latest"><img src="https://img.shields.io/badge/Download-VI--Snow.dll-c9349b?style=for-the-badge" alt="Download VI-Snow.dll"></a>
 
-- snow lies on the ground, roofs, trees and parked cars, Vice City included
-- rain and other weather fall as snow
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Snow?style=flat-square&color=c9349b&label=release&labelColor=1d0a33)](https://github.com/IkBrian/VI-Snow/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Snow/total?style=flat-square&color=8e2a8c&labelColor=1d0a33)](https://github.com/IkBrian/VI-Snow/releases)
+![One DLL](https://img.shields.io/badge/install-one_DLL-ff9b55?style=flat-square&labelColor=1d0a33)
+![Runner compatible](https://img.shields.io/badge/runner-compatible-b56bff?style=flat-square&labelColor=1d0a33)
+[![License](https://img.shields.io/github/license/IkBrian/VI-Snow?style=flat-square&color=f36a78&labelColor=1d0a33)](LICENSE)
 
-Turning it off puts the game's own values back. It does not touch your saves or the game files.
+**[Features](#features)** · **[Install](#install)** · **[How it works](#how-it-works)** ·
+**[Known issues](#known-issues)** · **[Building](#building)** · **[More mods](#more-gta-vi-mods)**
+
+</div>
+
+---
+
+## Features
+
+| | |
+| --- | --- |
+| ❄️ **Snow on the ground** | Roads, grass, roofs, trees and parked cars turn white, Vice City included. |
+| 🌨️ **Falling snow** | Rain and other weather fall as snow. |
+| ⌨️ **One key** | **F11** turns it on and off, any time. |
+| ↩️ **Nothing kept** | Turn it off and the game's own values go back. Nothing goes into your save or the game files. |
 
 ## Install
 
-Copy `VI-Snow.dll` into your runner's `mods` folder (for example `VODKA\mods`). It works with any runner that runs game build **1.0.2.1** and can load a DLL into the game. It does nothing on other builds.
+> [!IMPORTANT]
+> VI-Snow works with **one game build only**: the Xbox Series ("Scarlett") version **1.0.2.1**. It checks the build
+> and stays off on any other version. Use it with your own copy of the game.
+> It works with any runner that runs this build and can load a DLL into the game.
 
-What it did is written to `VI-Snow.log` next to the DLL.
+1. **Download** `VI-Snow.dll` from the [latest release](https://github.com/IkBrian/VI-Snow/releases/latest).
+2. **Drop it** in your runner's `mods` folder, for example `VODKA\mods\VI-Snow.dll`.
+3. **Start the game** and load into the world.
+4. Press **F11** to turn the snow on or off.
 
-Don't use it together with another snow or weather mod that turns on the game's snow, since both change the same settings.
+What the mod did is written to `VI-Snow.log` next to the DLL.
 
-## Known limits
+## How it works
 
-- Falling flakes can look dark in shade and at night, because the game lights them only by the sun.
-- Fields far away can stay green until you come closer.
-- Snow settles only on surfaces that are close to flat.
+The engine still has a full snow system: a renderer that lays snow over everything drawn, and a weather setting that
+turns rain into snow. No weather in the game ever switches them on. The mod flips those switches, points the ground
+snow at the game's plain white texture (the game ships no snow texture of its own), and puts every value back when
+you turn it off.
 
-## Build
+## Known issues
 
-Needs the Visual Studio C++ build tools. Run `build.bat`. It builds `VI-Snow.dll` and runs a self-check against fake game memory (`rundll32 VI-Snow.dll,Test`). Set `MODS_DIR` first to have it copy the DLL into your mods folder.
+- **Falling flakes can look dark in shade and at night.** The game lights them only by the sun.
+- **Fields far away can stay green** until you come closer.
+- **Snow only settles on surfaces that are close to flat.**
+- If something looks wrong, open an issue and attach `VI-Snow.log`.
 
-## Credits
+## Building
 
-Snow addresses from [dynamic-weather-seasons](https://github.com/kGierek/dynamic-weather-seasons) by kGierek. The code here is separate.
+Needs Visual Studio (or Build Tools) with "Desktop development with C++".
 
-## License
+```
+git clone https://github.com/IkBrian/VI-Snow
+cd VI-Snow
+build.bat
+```
 
-MIT
+`build.bat` makes `VI-Snow.dll` and runs its self-check against fake game memory (`rundll32 VI-Snow.dll,Test`, no
+game needed). Set `MODS_DIR` to your mods folder first to have it copy the DLL there.
+
+## More GTA VI mods
+
+<div align="center">
+
+<sub>All free and open source, and they work together on game build 1.0.2.1.</sub>
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/IkBrian/VI-Trainer"><img src="https://raw.githubusercontent.com/IkBrian/VI-Trainer/main/docs/store/banner.png" alt="VI Trainer"></a><br>
+<b><a href="https://github.com/IkBrian/VI-Trainer">VI Trainer</a></b><br>
+<sub>God mode, noclip, 329 vehicles, 106 weapons, a gravity gun and teleports</sub><br><br>
+<a href="https://github.com/IkBrian/VI-Trainer/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI Trainer"></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/banner.png" alt="VI-Presence"></a><br>
+<b><a href="https://github.com/IkBrian/VI-Presence">VI-Presence</a></b><br>
+<sub>Discord Rich Presence: where you are, your mission, vehicle, weather, money and character</sub><br><br>
+<a href="https://github.com/IkBrian/VI-Presence/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-Presence"></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/banner.png" alt="VI-CopBlips"></a><br>
+<b><a href="https://github.com/IkBrian/VI-CopBlips">VI-CopBlips</a></b><br>
+<sub>Red and blue flashing cop dots back on the minimap</sub><br><br>
+<a href="https://github.com/IkBrian/VI-CopBlips/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-CopBlips"></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/IkBrian/VI-SeaLevel"><img src="https://raw.githubusercontent.com/IkBrian/VI-SeaLevel/main/docs/banner.png" alt="VI-SeaLevel"></a><br>
+<b><a href="https://github.com/IkBrian/VI-SeaLevel">VI-SeaLevel</a></b><br>
+<sub>Flood the streets, or drain the sea to walk the seabed</sub><br><br>
+<a href="https://github.com/IkBrian/VI-SeaLevel/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-SeaLevel"></a>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Released under the <a href="LICENSE">MIT License</a>.</sub><br>
+<sub>VI-Snow is a fan project and isn't affiliated with Rockstar Games or Take-Two Interactive.</sub>
+
+</div>
