@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/banner.png" width="100%" alt="VI-Snow: let it snow in Leonida">
+
 # VI-Snow
 
 **Let it snow in *Grand Theft Auto VI* (game build `1.0.2.1`)**<br>
@@ -13,12 +15,25 @@
 ![Runner compatible](https://img.shields.io/badge/runner-compatible-b56bff?style=flat-square&labelColor=1d0a33)
 [![License](https://img.shields.io/github/license/IkBrian/VI-Snow?style=flat-square&color=f36a78&labelColor=1d0a33)](LICENSE)
 
-**[Features](#features)** · **[Install](#install)** · **[How it works](#how-it-works)** ·
+**[Preview](#preview)** · **[Features](#features)** · **[Install](#install)** · **[How it works](#how-it-works)** ·
 **[Known issues](#known-issues)** · **[Building](#building)** · **[More mods](#more-gta-vi-mods)**
 
 </div>
 
 ---
+
+## Preview
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><img src="docs/snow-parking.png" width="420" alt="A red sports car in a snow-covered car park by a river, a motorhome and a bridge behind it"><br><sub>A car park by the river, under snow</sub></td>
+<td align="center"><img src="docs/snow-park.png" width="420" alt="A snowy path through a park in Vice City, palm trees and white plants, towers behind"><br><sub>Snow under the palm trees in Vice City</sub></td>
+</tr>
+</table>
+
+</div>
 
 ## Features
 
@@ -115,5 +130,7 @@ game needed). Set `MODS_DIR` to your mods folder first to have it copy the DLL t
 
 <sub>Released under the <a href="LICENSE">MIT License</a>.</sub><br>
 <sub>VI-Snow is a fan project and isn't affiliated with Rockstar Games or Take-Two Interactive.</sub>
+
+<sub>PortWatch verification: portwatch-verify-m6642jpaqcep</sub>
 
 </div>
