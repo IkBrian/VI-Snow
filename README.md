@@ -120,6 +120,14 @@ game needed). Set `MODS_DIR` to your mods folder first to have it copy the DLL t
 <a href="https://github.com/IkBrian/VI-SeaLevel/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-SeaLevel"></a>
 </td>
 </tr>
+<tr>
+<td align="center" colspan="2" valign="top">
+<a href="https://github.com/IkBrian/VI-Snow"><img src="docs/banner.png" width="50%" alt="VI-Snow"></a><br>
+<b>VI-Snow</b><br>
+<sub>Let it snow in Leonida: snow on the ground and falling snow, on and off with F11</sub><br><br>
+<img src="https://img.shields.io/badge/you're_here-555?style=flat-square" alt="You're here">
+</td>
+</tr>
 </table>
 
 </div>
